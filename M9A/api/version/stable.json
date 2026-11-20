@@ -1,93 +1,93 @@
 {
-  "version": "v4.14.0",
-  "name": "v4.14.0",
-  "published_at": "2026-11-08T12:22:16Z",
-  "html_url": "https://github.com/MAA1999/M9A/releases/tag/v4.14.0",
+  "version": "v4.14.1",
+  "name": "v4.14.1",
+  "published_at": "2026-11-20T09:41:10Z",
+  "html_url": "https://github.com/MAA1999/M9A/releases/tag/v4.14.1",
   "assets": [
     {
-      "name": "M9A-android-arm64-v8a-v4.14.0.apk",
-      "size": 104844004,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-android-arm64-v8a-v4.14.0.apk",
+      "name": "M9A-android-arm64-v8a-v4.14.1.apk",
+      "size": 105493031,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-android-arm64-v8a-v4.14.1.apk",
       "mirrors": []
     },
     {
-      "name": "M9A-android-universal-v4.14.0.apk",
-      "size": 153356075,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-android-universal-v4.14.0.apk",
+      "name": "M9A-android-universal-v4.14.1.apk",
+      "size": 154662732,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-android-universal-v4.14.1.apk",
       "mirrors": []
     },
     {
-      "name": "M9A-android-x86_64-v4.14.0.apk",
-      "size": 110960701,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-android-x86_64-v4.14.0.apk",
+      "name": "M9A-android-x86_64-v4.14.1.apk",
+      "size": 111619571,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-android-x86_64-v4.14.1.apk",
       "mirrors": []
     },
     {
-      "name": "M9A-linux-aarch64-v4.14.0-MFAA.tar.gz",
-      "size": 210840105,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-linux-aarch64-v4.14.0-MFAA.tar.gz",
+      "name": "M9A-linux-aarch64-v4.14.1-MFAA.tar.gz",
+      "size": 211382978,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-linux-aarch64-v4.14.1-MFAA.tar.gz",
       "mirrors": []
     },
     {
-      "name": "M9A-linux-x86_64-v4.14.0-MFAA.tar.gz",
-      "size": 224847586,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-linux-x86_64-v4.14.0-MFAA.tar.gz",
+      "name": "M9A-linux-x86_64-v4.14.1-MFAA.tar.gz",
+      "size": 225362905,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-linux-x86_64-v4.14.1-MFAA.tar.gz",
       "mirrors": []
     },
     {
-      "name": "M9A-linux-x86_64-v4.14.0-MXU.tar.gz",
-      "size": 292513065,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-linux-x86_64-v4.14.0-MXU.tar.gz",
+      "name": "M9A-linux-x86_64-v4.14.1-MXU.tar.gz",
+      "size": 297310986,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-linux-x86_64-v4.14.1-MXU.tar.gz",
       "mirrors": []
     },
     {
-      "name": "M9A-macos-aarch64-v4.14.0-MFAA.tar.gz",
-      "size": 195510773,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-macos-aarch64-v4.14.0-MFAA.tar.gz",
+      "name": "M9A-macos-aarch64-v4.14.1-MFAA.tar.gz",
+      "size": 196072804,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-macos-aarch64-v4.14.1-MFAA.tar.gz",
       "mirrors": []
     },
     {
-      "name": "M9A-macos-aarch64-v4.14.0-MXU.dmg",
-      "size": 179809011,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-macos-aarch64-v4.14.0-MXU.dmg",
+      "name": "M9A-macos-aarch64-v4.14.1-MXU.dmg",
+      "size": 185520496,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-macos-aarch64-v4.14.1-MXU.dmg",
       "mirrors": []
     },
     {
-      "name": "M9A-macos-x86_64-v4.14.0-MFAA.tar.gz",
-      "size": 199594648,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-macos-x86_64-v4.14.0-MFAA.tar.gz",
+      "name": "M9A-macos-x86_64-v4.14.1-MFAA.tar.gz",
+      "size": 200155522,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-macos-x86_64-v4.14.1-MFAA.tar.gz",
       "mirrors": []
     },
     {
-      "name": "M9A-macos-x86_64-v4.14.0-MXU.dmg",
-      "size": 175583365,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-macos-x86_64-v4.14.0-MXU.dmg",
+      "name": "M9A-macos-x86_64-v4.14.1-MXU.dmg",
+      "size": 182887245,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-macos-x86_64-v4.14.1-MXU.dmg",
       "mirrors": []
     },
     {
-      "name": "M9A-win-aarch64-v4.14.0-MFAA.zip",
-      "size": 188412052,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-win-aarch64-v4.14.0-MFAA.zip",
+      "name": "M9A-win-aarch64-v4.14.1-MFAA.zip",
+      "size": 188613770,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-win-aarch64-v4.14.1-MFAA.zip",
       "mirrors": []
     },
     {
-      "name": "M9A-win-aarch64-v4.14.0-MXU.zip",
-      "size": 127857880,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-win-aarch64-v4.14.0-MXU.zip",
+      "name": "M9A-win-aarch64-v4.14.1-MXU.zip",
+      "size": 132285812,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-win-aarch64-v4.14.1-MXU.zip",
       "mirrors": []
     },
     {
-      "name": "M9A-win-x86_64-v4.14.0-MFAA.zip",
-      "size": 196944356,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-win-x86_64-v4.14.0-MFAA.zip",
+      "name": "M9A-win-x86_64-v4.14.1-MFAA.zip",
+      "size": 197148721,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-win-x86_64-v4.14.1-MFAA.zip",
       "mirrors": []
     },
     {
-      "name": "M9A-win-x86_64-v4.14.0-MXU.zip",
-      "size": 136248999,
-      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.0/M9A-win-x86_64-v4.14.0-MXU.zip",
+      "name": "M9A-win-x86_64-v4.14.1-MXU.zip",
+      "size": 140704313,
+      "url": "https://github.com/MAA1999/M9A/releases/download/v4.14.1/M9A-win-x86_64-v4.14.1-MXU.zip",
       "mirrors": []
     }
   ],
-  "updated": 1794144411306
+  "updated": 1795206164531
 }
